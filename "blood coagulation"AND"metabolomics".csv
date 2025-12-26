@@ -1,0 +1,56 @@
+﻿Metabolite,Count,PMIDs
+water,5,24490576;29149492;34688198;37088809;37607318
+cholesterol,5,21954454;27062832;27716559;28183443;32456947
+arachidonic acid,5,21954454;24187840;24469093;29149492;39182293
+urea,3,26962184;33773557;38837795
+linoleic acid,2,39182293;40133696
+calcium,2,32142632;36319860
+phosphate,2,25912459;38520676
+citrulline,2,26962184;38837795
+sodium,2,25912459;37088809
+ornithine,2,26962184;38837795
+serotonin,2,38520676;39265992
+guanine,2,30901608;39395239
+epinephrine,1,29149492
+bilirubin,1,30073154
+l-phenylalanine,1,29149492
+oxygen,1,29078897
+carbon dioxide,1,29078897
+glutathione,1,29029392
+adenosine,1,30901608
+spermine,1,29029392
+myo-inositol,1,40133696
+spermidine,1,29029392
+succinic acid,1,27716559
+pyroglutamic acid,1,27716559
+aspirin,1,31252591
+betaine,1,26962184
+choline,1,26962184
+trimethylamine,1,26962184
+trimethylamine n-oxide,1,26962184
+ethanol,1,24469093
+cholic acid,1,24469093
+thiamine,1,24187840
+adenosine monophosphate,1,30901608
+thyroxine,1,34210154
+thromboxane a2,1,31252591
+taurine,1,37088809
+guanosine,1,40056982
+guanosine monophosphate,1,40056982
+phenol,1,39395239
+naringenin,1,39395239
+l-proline,1,38837795
+nitric oxide,1,38837795
+sphingosine,1,38520676
+l-tyrosine,1,37088809
+l-arginine,1,37088809
+creatinine,1,31252591
+hypotaurine,1,37088809
+folic acid,1,34634699
+citric acid,1,34566957
+malic acid,1,34566957
+3-hydroxyisovaleric acid,1,34566957
+ammonia,1,33773557
+gamma-aminobutyric acid,1,33101022
+glycine,1,32471328
+sucrose,1,24187840
